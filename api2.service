@@ -1,0 +1,13 @@
+[Unit]
+Description=API 2 - Python Flask
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/ubuntu/api2-python
+ExecStart=/usr/bin/python3 /home/ubuntu/api2-python/app.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=API 1 - Node.js
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/ubuntu/api1-nodejs
+ExecStart=/usr/bin/node /home/ubuntu/api1-nodejs/server.js
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
